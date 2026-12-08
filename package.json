@@ -1,0 +1,42 @@
+{
+  "private": true,
+  "name": "remnote-mc-crossout",
+  "version": "0.1.0",
+  "license": "MIT",
+  "scripts": {
+    "check-types": "tsc",
+    "dev": "cross-env NODE_ENV=development webpack-dev-server --color --progress --no-open",
+    "build": "npx remnote-plugin validate && shx rm -rf dist && cross-env NODE_ENV=production webpack --color --progress && cd dist && bestzip ../PluginZip.zip ./*",
+    "test": "vitest run",
+    "build:userscript": "esbuild userscript/entry.ts --bundle --format=iife --target=es2020 --outfile=dist-userscript/body.js && cat userscript/header.txt dist-userscript/body.js > dist-userscript/remnote-mc-crossout.user.js && rm dist-userscript/body.js"
+  },
+  "dependencies": {
+    "@remnote/plugin-sdk": "latest",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2"
+  },
+  "devDependencies": {
+    "@pmmmwh/react-refresh-webpack-plugin": "^0.5.7",
+    "@types/node": "^18.0.3",
+    "@types/react": "^17.0.2",
+    "@types/react-dom": "^17.0.2",
+    "bestzip": "^2.2.1",
+    "copy-webpack-plugin": "^11.0.0",
+    "cross-env": "^7.0.3",
+    "esbuild-loader": "^2.19.0",
+    "html-webpack-plugin": "^5.5.0",
+    "jsdom": "^25.0.1",
+    "react-refresh": "^0.14.0",
+    "shx": "^0.3.4",
+    "typescript": "^4.7.4",
+    "vitest": "^2.1.9",
+    "webpack": "^5.73.0",
+    "webpack-cli": "^4.10.0",
+    "webpack-dev-server": "^4.9.3"
+  },
+  "allowScripts": {
+    "esbuild@0.14.48": true,
+    "esbuild@0.21.5": true
+  },
+  "description": "Cross out and lock multiple-choice answers in the RemNote flashcard queue"
+}

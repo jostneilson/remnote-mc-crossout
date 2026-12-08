@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 1,
+  "id": "mc-crossout",
+  "name": "Multiple Choice Cross-Out",
+  "author": "jostneilson",
+  "repoUrl": "https://github.com/jostneilson/remnote-mc-crossout",
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 0
+  },
+  "theme": [],
+  "enableOnMobile": false,
+  "description": "Right-click a multiple-choice answer in the queue to cross it out and lock it. Right-click again to restore it.",
+  "requestNative": true,
+  "requiredScopes": [
+    {
+      "type": "All",
+      "level": "Read"
+    }
+  ]
+}

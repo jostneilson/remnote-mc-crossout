@@ -1,0 +1,10 @@
+// ==UserScript==
+// @name         RemNote Multiple Choice Cross-Out
+// @namespace    https://github.com/jostneilson/remnote-mc-crossout
+// @version      0.1.0
+// @description  Right-click a multiple-choice answer in the RemNote queue to cross it out and lock it. Right-click again to restore.
+// @match        https://www.remnote.com/*
+// @match        https://remnote.com/*
+// @run-at       document-idle
+// @grant        none
+// ==/UserScript==
